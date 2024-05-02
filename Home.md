@@ -44,9 +44,11 @@ Collaborate seamlessly with your team members. Share tasks, files, and updates i
 ## FAQ
 
 **Q: Is XYZ Software compatible with my operating system?**
+
 A: XYZ Software is compatible with Windows, macOS, and Linux.
 
 **Q: Can I integrate XYZ Software with other tools I use?**
+
 A: Yes, XYZ Software supports integrations with popular tools such as Slack, Trello, and Google Drive.
 
 ## Support
