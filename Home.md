@@ -1,6 +1,6 @@
 # Welcome to my technical writing portfolio
 
-This is just to show that I am capable of writing in Markdown, a markup language I am very familiar with.
+Welcome to this sample Wiki. In here I will show some of my capacities with the current content. This is basically an initial presentation on how I can manage markdown documentation for this repository.
 
 ## Table of Contents
 1. [Getting Started](#getting-started)
@@ -18,7 +18,10 @@ This is just to show that I am capable of writing in Markdown, a markup language
 
 ### Installation
 
-To install XYZ Software, simply download the installer from our website and follow the on-screen instructions.
+To install XYZ Software, you will need to execute the following code:
+´´´
+sudo apt-get install xyz
+´´´
 
 ### Quick Start
 
