@@ -19,9 +19,9 @@ Welcome to this sample Wiki. In here I will show some of my capacities with the 
 ### Installation
 
 To install XYZ Software, you will need to execute the following code:
-´´´
+```
 sudo apt-get install xyz
-´´´
+```
 
 ### Quick Start
 
